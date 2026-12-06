@@ -1,4 +1,4 @@
-"""Запуск из корня проекта: py -3.11 -m unittest discover -s tests -v"""
+"""Запуск из корня проекта: py -m unittest discover -s tests -v"""
 
 import unittest
 from numbers import Real
